@@ -1,0 +1,103 @@
+# === Unity generated (never commit) ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# Burst / IL2CPP debug folders
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Asset Store tools cache
+AssetStoreTools/
+
+# Auto-generated VS / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D generated meta that shouldn't be in repo for ignored files
+*.pidb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# Gradle / Android local
+.gradle/
+local.properties
+*.apk
+*.aab
+*.obb
+*.unitypackage
+
+# Python / local tooling
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Node (diagram tooling)
+node_modules/
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local IDE / Cursor
+.cursor/
+*.log
+compile.log
+unity_batch.log
+file error.txt
+FIX_AR_SUBSYSTEM.txt
+.vsconfig
+
+# === Project-local: keep out of GitHub ===
+# Academic / report docs (local only; README.md is the single public doc)
+docs/
+ACADEMIC_PROJECT_REPORT.md
+ARCHITECTURE_2.0.md
+IEEE_PAPER_DRAFT.md
+PROJECT_REPORT.md
+table.md
+README - Copy.md
+
+# Evaluation / ML run artifacts (keep model under Assets/Models)
+runs/
+datasets/
+*.pt
+!Assets/Models/*.pt
+!Assets/Models/*.pt.meta
+
+# Zips / backup sources
+*.zip
+demo.apk
+
+# Session telemetry exports (device/local)
+**/UA_AR_NAV/
+**/telemetry.csv
+**/evaluation_summary.csv
+**/ieee_evaluation_report.md

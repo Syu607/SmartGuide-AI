@@ -1,0 +1,12 @@
+PLACE YOUR yolov8n.sentis FILE IN THIS FOLDER.
+
+How to get the .sentis file:
+1. Export from Python:
+   from ultralytics import YOLO
+   YOLO("yolov8n.pt").export(format="onnx", imgsz=640, simplify=True)
+
+2. Copy yolov8n.onnx into this folder (Assets/Models/)
+
+3. Unity auto-converts it to yolov8n.sentis
+
+4. Drag yolov8n.sentis into the "Model Asset" field on the ARSceneSetup component.
