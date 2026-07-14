@@ -6,6 +6,7 @@
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
+.utmp/
 MemoryCaptures/
 Recordings/
 
@@ -84,6 +85,7 @@ IEEE_PAPER_DRAFT.md
 PROJECT_REPORT.md
 table.md
 README - Copy.md
+release-notes-*.md
 
 # Evaluation / ML run artifacts (keep model under Assets/Models)
 runs/
@@ -95,11 +97,11 @@ datasets/
 # Zips / backup sources
 *.zip
 demo.apk
+SmartGuide-AI-*.apk
 
 # Session telemetry exports (device/local)
 **/UA_AR_NAV/
 **/telemetry.csv
 **/evaluation_summary.csv
 **/ieee_evaluation_report.md
-
-/Scripts
+/scripts
